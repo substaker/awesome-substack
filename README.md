@@ -256,6 +256,7 @@ Substack has become one of the most important platforms for independent writing,
 - [Feedbin](https://feedbin.com/) - RSS reader that also supports following Substack newsletters alongside traditional RSS feeds.
 - [Meco](https://www.meco.app/) - A newsletter aggregator that moves newsletters out of your inbox and into a distraction-free reader.
 - [Omnivore](https://omnivore.app/) - Open-source read-it-later app that works well with Substack newsletters.
+- [substack-export](https://github.com/cristiancinzeaca/substack-export) - Open-source Python script that exports any Substack newsletter (custom domains too) to CSV, JSON or Markdown, with likes, comments and full text of free posts. No login.
 
 ## Tools for Substack Writers
 
