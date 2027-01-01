@@ -53,6 +53,7 @@ Substack has become one of the most important platforms for independent writing,
 - [Computers Are Bad](https://computer.rip/) - Deep-cut technical and historical explorations of computing infrastructure.
 - [Scarlet Ink](https://www.scarletink.com/) - Dave Anderson (ex-Amazon Principal Engineer) on career development, leadership, and talent in tech.
 - [Latent Space](https://www.latent.space/) - The AI Engineer newsletter and top technical AI podcast covering how leading labs build Agents, Models, and Infrastructure.
+- [Substack PDF Downloader](https://neocortexai.in/substack-pdf-downloader) - Chrome extension to export any Substack post or newsletter to clean PDF, Markdown, or JSON locally.
 
 ## Artificial Intelligence & Machine Learning
 
